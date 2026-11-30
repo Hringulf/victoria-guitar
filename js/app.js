@@ -116,8 +116,6 @@ function effectiveBPM() {
 
 function unlockAudioUI() {
   audio.unlock();
-  const banner = $('audio-banner');
-  if (banner) banner.classList.add('hidden');
 }
 
 function loadLocalData() {
@@ -1031,12 +1029,13 @@ function exportCurrentExerciseJSON() {
 // ---------- Wiring & Init ----------
 
 function bindUI() {
-  // Audio unlock on first gesture anywhere
-  document.addEventListener('pointerdown', () => {
-    if (!audio.unlocked) unlockAudioUI();
-  }, { once: true });
+  // Silent iOS AudioContext unlock on first user interaction (no banner)
+  const silentUnlock = () => {
+    if (!audio.unlocked) audio.unlock();
+  };
+  document.addEventListener('touchstart', silentUnlock, { once: true, passive: true });
+  document.addEventListener('pointerdown', silentUnlock, { once: true });
 
-  $('btn-unlock-audio')?.addEventListener('click', unlockAudioUI);
   $('btn-reload-app')?.addEventListener('click', () => window.location.reload());
 
   // Header Brand Home & Mode Switch

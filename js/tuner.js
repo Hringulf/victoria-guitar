@@ -4,6 +4,7 @@ export class WebPitchTuner {
   constructor(onUpdate) {
     this.onUpdate = onUpdate;
     this.isRunning = false;
+    this.isStarting = false;
     this.ctx = null;
     this.stream = null;
     this.analyser = null;
@@ -12,42 +13,140 @@ export class WebPitchTuner {
     this.smoothedFreq = 0;
   }
 
-  async start() {
-    if (this.isRunning) return;
-    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+  /**
+   * Must be called directly and synchronously inside a user click/tap event handler!
+   * Creates & resumes AudioContext and invokes getUserMedia BEFORE any await so
+   * iOS Safari & Standalone Home-Screen PWAs preserve the user gesture.
+   */
+  start() {
+    if (this.isRunning || this.isStarting) return;
+
+    if (!navigator.mediaDevices || typeof navigator.mediaDevices.getUserMedia !== 'function') {
       this.onUpdate({
         isRunning: false,
-        status: 'Mikrofonzugriff wird von diesem Browser-Kontext nicht unterstützt (HTTPS erforderlich). Nutze unten die Referenztöne!'
+        status: 'Mikrofonzugriff in diesem Modus blockiert (HTTPS erforderlich). Bitte in iOS unter Einstellungen → Safari → Mikrofon erlauben oder unten die Referenztöne nutzen.'
       });
       return;
     }
 
-    try {
-      this.stream = await navigator.mediaDevices.getUserMedia({
-        audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false }
-      });
-      const AudioCtx = window.AudioContext || window.webkitAudioContext;
-      this.ctx = new AudioCtx();
-      const source = this.ctx.createMediaStreamSource(this.stream);
-      this.analyser = this.ctx.createAnalyser();
-      this.analyser.fftSize = 4096;
-      source.connect(this.analyser);
-
-      this.isRunning = true;
-      this.smoothedFreq = 0;
-      this.onUpdate({ isRunning: true, status: 'Hört zu… Schlage eine einzelne Saite klar an.' });
-      this._loop();
-    } catch (err) {
-      this.stop();
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) {
       this.onUpdate({
         isRunning: false,
-        status: 'Mikrofonzugriff abgelehnt oder nicht verfügbar. Zum Üben wird kein Mikrofon benötigt.'
+        status: 'Web Audio API wird von diesem Browser nicht unterstützt.'
       });
+      return;
     }
+
+    this.isStarting = true;
+    this.onUpdate({
+      isRunning: false,
+      status: 'Mikrofon wird aktiviert… Bitte Zugriff erlauben.'
+    });
+
+    // 1. Synchronously create & resume AudioContext inside the click gesture
+    let ctx;
+    let resumePromise;
+    try {
+      ctx = new AudioCtx();
+      this.ctx = ctx;
+      resumePromise = ctx.state === 'suspended' ? ctx.resume() : Promise.resolve();
+    } catch (err) {
+      this.isStarting = false;
+      this.onUpdate({
+        isRunning: false,
+        status: `AudioContext konnte nicht erstellt werden (${err?.message || 'Unbekannter Fehler'}).`
+      });
+      return;
+    }
+
+    // 2. Synchronously invoke getUserMedia inside the exact same click gesture
+    const constraints = {
+      audio: {
+        echoCancellation: false,
+        noiseSuppression: false,
+        autoGainControl: false
+      }
+    };
+
+    let mediaPromise;
+    try {
+      mediaPromise = navigator.mediaDevices.getUserMedia(constraints);
+    } catch (err) {
+      this._handleError(err);
+      return;
+    }
+
+    mediaPromise
+      .catch((err) => {
+        // Fallback if specific audio constraints are rejected on some iOS versions
+        if (err && (err.name === 'OverconstrainedError' || err.name === 'TypeError')) {
+          return navigator.mediaDevices.getUserMedia({ audio: true });
+        }
+        throw err;
+      })
+      .then(async (stream) => {
+        if (!this.isStarting) {
+          stream.getTracks().forEach((t) => t.stop());
+          return;
+        }
+        this.stream = stream;
+
+        // Ensure AudioContext is running on iOS after permission prompt closes
+        await resumePromise.catch(() => {});
+        if (ctx.state === 'suspended') {
+          await ctx.resume().catch(() => {});
+        }
+
+        const source = ctx.createMediaStreamSource(stream);
+        const analyser = ctx.createAnalyser();
+        analyser.fftSize = 4096;
+        analyser.smoothingTimeConstant = 0;
+        source.connect(analyser);
+
+        this.analyser = analyser;
+        this.isStarting = false;
+        this.isRunning = true;
+        this.smoothedFreq = 0;
+
+        const actualSR = ctx.sampleRate || 48000;
+        this.onUpdate({
+          isRunning: true,
+          status: `Hört zu (${Math.round(actualSR / 1000)} kHz)… Schlage eine einzelne Saite klar an.`
+        });
+        this._loop();
+      })
+      .catch((err) => {
+        this._handleError(err);
+      });
+  }
+
+  _handleError(err) {
+    this.stop();
+    const name = err?.name || '';
+    let msg;
+    if (name === 'NotAllowedError' || name === 'PermissionDeniedError' || name === 'SecurityError') {
+      msg = 'Mikrofonzugriff verweigert. Bitte in iOS unter Einstellungen → Safari → Mikrofon auf „Erlauben“ stellen (zum normalen Üben ist kein Mikrofon nötig).';
+    } else if (name === 'NotFoundError' || name === 'DevicesNotFoundError') {
+      msg = 'Kein Mikrofon gefunden. Prüfe die iPhone-Audio-Einstellungen oder nutze unten die Referenztöne.';
+    } else if (name === 'NotReadableError' || name === 'AbortError') {
+      msg = 'Mikrofon wird gerade von einer anderen App blockiert. Bitte kurz schließen und erneut versuchen.';
+    } else {
+      msg = `Mikrofon konnte nicht gestartet werden (${name || err?.message || 'Fehler'}). Bitte in iOS unter Einstellungen → Safari → Mikrofon erlauben.`;
+    }
+    this.onUpdate({
+      isRunning: false,
+      midi: null,
+      freq: 0,
+      cents: 0,
+      level: 0,
+      status: msg
+    });
   }
 
   stop() {
     this.isRunning = false;
+    this.isStarting = false;
     if (this.rafId) cancelAnimationFrame(this.rafId);
     this.rafId = null;
     if (this.stream) {
@@ -71,7 +170,13 @@ export class WebPitchTuner {
   }
 
   _loop() {
-    if (!this.isRunning || !this.analyser) return;
+    if (!this.isRunning || !this.analyser || !this.ctx) return;
+
+    // On iOS, if AudioContext gets re-suspended after backgrounding, try resuming
+    if (this.ctx.state === 'suspended') {
+      this.ctx.resume().catch(() => {});
+    }
+
     this.analyser.getFloatTimeDomainData(this.buf);
 
     let sumSq = 0;
@@ -79,8 +184,11 @@ export class WebPitchTuner {
     const rms = Math.sqrt(sumSq / this.buf.length);
     const level = Math.min(1, rms * 8);
 
-    if (rms > 0.01) {
-      const freq = this._yinDetect(this.buf, this.ctx.sampleRate, 65, 1400);
+    // Use actual AudioContext sampleRate (typically 48000 Hz on iPhone 17 Pro)
+    const sampleRate = this.ctx.sampleRate || 48000;
+
+    if (rms > 0.009) {
+      const freq = this._yinDetect(this.buf, sampleRate, 65, 1400);
       if (freq) {
         if (!this.smoothedFreq || Math.abs(freq - this.smoothedFreq) / this.smoothedFreq > 0.08) {
           this.smoothedFreq = freq;
@@ -93,8 +201,7 @@ export class WebPitchTuner {
           midi,
           freq: this.smoothedFreq,
           cents: Math.max(-50, Math.min(50, cents)),
-          level,
-          status: 'Hört zu…'
+          level
         });
       }
     } else {
