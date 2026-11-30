@@ -1,0 +1,33 @@
+{
+  "name": "Victoria Guitar Studio",
+  "short_name": "Victoria",
+  "description": "Offline Gitarren-Übungsstudio im Ibanez JEM77 BFP & Akustik-Design mit interaktivem 24-Bund-Griffbrett, Synchron-Tabulatur, 136 Akkorden und Karplus-Strong-Audio-Engine.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1021",
+  "theme_color": "#0b1021",
+  "lang": "de",
+  "categories": ["music", "education"],
+  "icons": [
+    {
+      "src": "./icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

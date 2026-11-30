@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="de" data-mode="electric">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Victoria Guitar Studio</title>
+
+  <!-- iOS Safari PWA Fullscreen & Home Screen Icon -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Victoria">
+  <meta name="theme-color" content="#0b1021" id="meta-theme-color">
+  <meta name="format-detection" content="telephone=no">
+
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="./icons/icon-512.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Header (Safe Area Top for Dynamic Island) -->
+    <header class="app-header">
+      <div class="header-top-row">
+        <button id="btn-back" class="back-btn hidden" type="button" aria-label="Zurück">
+          <span class="back-arrow">←</span>
+          <span id="btn-back-label">Übungen</span>
+        </button>
+
+        <button id="btn-brand-home" class="brand-btn" type="button" aria-label="Startansicht">
+          <img src="./icons/apple-touch-icon.png" alt="" class="brand-icon">
+          <div class="brand-text">
+            <span class="brand-title">Victoria Guitar Studio</span>
+            <span class="brand-sub" id="brand-subtitle">JEM77 BFP &amp; Akustik</span>
+          </div>
+        </button>
+      </div>
+
+      <div class="mode-switch" role="group" aria-label="Gitarren-Modus">
+        <button id="mode-electric" class="mode-btn active" type="button">⚡ E-Gitarre (JEM77)</button>
+        <button id="mode-acoustic" class="mode-btn" type="button">🎸 Akustikgitarre</button>
+      </div>
+    </header>
+
+    <!-- iOS Audio Unlock & Silent Switch Hint Banner -->
+    <div id="audio-banner" class="audio-banner" role="status">
+      <span class="audio-banner-text">🔊 Tippe auf einen Bund oder Play für Sound (prüfe ggf. den Stummschalter am iPhone).</span>
+      <button id="btn-unlock-audio" class="audio-banner-btn" type="button">Aktivieren</button>
+    </div>
+
+    <!-- Update Available Toast (from Service Worker) -->
+    <div id="update-toast" class="update-toast hidden" role="status">
+      <span>Neue Version verfügbar!</span>
+      <button id="btn-reload-app" type="button">Neu laden</button>
+    </div>
+
+    <!-- Main Scrollable Viewport -->
+    <main class="app-main" id="app-main">
+
+      <!-- VIEW 1: START / ÜBEN -->
+      <section id="view-practice" class="view active" aria-label="Start und Üben">
+        <!-- Active Exercise Header Card -->
+        <div class="exercise-banner card">
+          <div class="exercise-banner-top">
+            <button id="btn-open-list" class="pill-btn accent-soft" type="button">← Alle Übungen</button>
+            <div class="exercise-banner-actions">
+              <button id="btn-fav-current" class="icon-btn" type="button" aria-label="Favorit">☆</button>
+              <button id="btn-open-studio" class="pill-btn accent-soft" type="button">+ Generator / JSON</button>
+            </div>
+          </div>
+          <div class="exercise-title-row">
+            <h1 id="ex-title" class="ex-title">Lade Übung…</h1>
+            <span id="ex-badge" class="badge">E-Gitarre</span>
+          </div>
+          <p id="ex-desc" class="ex-desc"></p>
+        </div>
+
+        <!-- Compact Fretboard Options Strip (Right-Handed Fixed, No Left-Handed Toggle) -->
+        <div class="options-strip">
+          <select id="select-tuning" class="compact-select" aria-label="Stimmung"></select>
+
+          <div class="seg-mini" role="group" aria-label="Bünde">
+            <button id="frets-15" class="seg-mini-btn" type="button">15 B</button>
+            <button id="frets-24" class="seg-mini-btn active" type="button">24 B</button>
+          </div>
+
+          <div class="seg-mini" role="group" aria-label="Notenbezeichnung">
+            <button id="not-de" class="seg-mini-btn active" type="button">DE (H)</button>
+            <button id="not-int" class="seg-mini-btn" type="button">INT (B)</button>
+          </div>
+
+          <button id="toggle-notes" class="chip-btn active" type="button">Noten</button>
+          <button id="toggle-frets" class="chip-btn active" type="button">Bünde</button>
+          <button id="toggle-fingers" class="chip-btn active" type="button">Finger</button>
+
+          <div id="amp-group" class="seg-mini" role="group" aria-label="E-Gitarren-Amp">
+            <button data-tone="clean" class="seg-mini-btn amp-btn" type="button">Clean</button>
+            <button data-tone="crunch" class="seg-mini-btn amp-btn" type="button">Crunch</button>
+            <button data-tone="lead" class="seg-mini-btn amp-btn active" type="button">Lead</button>
+          </div>
+        </div>
+
+        <!-- Interactive Fretboard -->
+        <div class="fretboard-card card">
+          <div class="fretboard-scroll" id="practice-fretboard-scroll">
+            <canvas id="practice-fretboard" aria-label="Interaktives Griffbrett"></canvas>
+          </div>
+        </div>
+
+        <!-- Synchronized Tablature -->
+        <div class="tab-card card">
+          <div class="tab-header">
+            <span class="section-label">Synchron-Tabulatur</span>
+            <div class="tab-status-group">
+              <span id="countin-pill" class="countin-pill hidden">Vorzähler: 1</span>
+              <span id="loop-pill" class="loop-pill hidden">A–B Loop</span>
+              <span id="step-counter" class="mono-muted">1 / 1</span>
+            </div>
+          </div>
+          <div class="tab-scroll" id="tab-scroll">
+            <div id="tab-grid" class="tab-grid"></div>
+          </div>
+        </div>
+
+        <!-- Prominent Mobile Transport, Tempo, Loop & Speed-Trainer Card -->
+        <div class="controls-card card">
+          <!-- Practice Mode Switch -->
+          <div class="practice-mode-row">
+            <div class="seg-full" role="group" aria-label="Übungsmodus">
+              <button id="pm-playalong" class="seg-full-btn active" type="button">Mitspiel &amp; Loop</button>
+              <button id="pm-step" class="seg-full-btn" type="button">Schritt-für-Schritt</button>
+            </div>
+          </div>
+
+          <!-- Transport Buttons -->
+          <div id="transport-playalong" class="transport-row">
+            <button id="btn-play" class="primary-action-btn" type="button">▶ Abspielen</button>
+            <button id="btn-reset" class="secondary-action-btn" type="button" aria-label="Zurück zum Anfang">⏮ Start</button>
+          </div>
+
+          <div id="transport-step" class="transport-row hidden">
+            <button id="btn-step-prev" class="secondary-action-btn" type="button">← Zurück</button>
+            <button id="btn-step-replay" class="secondary-action-btn" type="button">🔊 Ton</button>
+            <button id="btn-step-next" class="primary-action-btn" type="button">Weiter →</button>
+          </div>
+
+          <!-- Prominent Tempo Control (40% - 120% BPM + Quick Presets) -->
+          <div class="tempo-box">
+            <div class="tempo-top">
+              <span class="section-label">TEMPO</span>
+              <span id="tempo-readout" class="tempo-readout">100% · 108 BPM</span>
+            </div>
+            <input id="tempo-slider" class="tempo-slider" type="range" min="40" max="120" step="5" value="100" aria-label="Tempo in Prozent">
+            <div class="tempo-presets">
+              <button class="tempo-preset-btn" data-pct="50" type="button">50 %</button>
+              <button class="tempo-preset-btn" data-pct="75" type="button">75 %</button>
+              <button class="tempo-preset-btn active" data-pct="100" type="button">100 %</button>
+              <button class="tempo-preset-btn" data-pct="120" type="button">120 %</button>
+            </div>
+          </div>
+
+          <!-- Count-In, Metronome, A-B Loop & Speed-Trainer -->
+          <div class="tools-row">
+            <button id="toggle-countin" class="chip-btn active" type="button">1-Takt-Vorzähler</button>
+            <button id="toggle-metronome" class="chip-btn active" type="button">Metronom</button>
+            <button id="toggle-ab" class="chip-btn" type="button">A–B Loop</button>
+            <button id="btn-set-a" class="mini-btn" type="button">Set A</button>
+            <button id="btn-set-b" class="mini-btn" type="button">Set B</button>
+            <button id="toggle-speed" class="chip-btn" type="button">Speed-Trainer</button>
+          </div>
+
+          <!-- Expandable Speed-Trainer Inline Config -->
+          <div id="speed-config" class="speed-config hidden">
+            <div class="speed-item">
+              <span>Steigerung</span>
+              <div class="stepper">
+                <button data-speed="step" data-delta="-1" type="button">−</button>
+                <span id="speed-step-val">+5%</span>
+                <button data-speed="step" data-delta="1" type="button">+</button>
+              </div>
+            </div>
+            <div class="speed-item">
+              <span>Nach Durchgängen</span>
+              <div class="stepper">
+                <button data-speed="loops" data-delta="-1" type="button">−</button>
+                <span id="speed-loops-val">2×</span>
+                <button data-speed="loops" data-delta="1" type="button">+</button>
+              </div>
+            </div>
+            <div class="speed-item">
+              <span>Ziel-Tempo</span>
+              <div class="stepper">
+                <button data-speed="target" data-delta="-5" type="button">−</button>
+                <span id="speed-target-val">110%</span>
+                <button data-speed="target" data-delta="5" type="button">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 2: ÜBUNGSLISTE -->
+      <section id="view-exercises" class="view" aria-label="Übungsliste">
+        <div class="list-toolbar card">
+          <div class="list-toolbar-top">
+            <div>
+              <h2 class="view-heading" id="ex-list-heading">E-Gitarren-Übungen</h2>
+              <span class="muted-sub" id="ex-list-count">22 Übungen</span>
+            </div>
+            <div class="list-toolbar-actions">
+              <button id="btn-filter-fav" class="chip-btn" type="button">★ Favoriten</button>
+              <button id="btn-open-studio-2" class="pill-btn accent-solid" type="button">+ Generator / JSON</button>
+            </div>
+          </div>
+          <div class="difficulty-bar" role="group" aria-label="Schwierigkeitsgrad">
+            <button class="diff-btn active" data-diff="Alle" type="button">Alle</button>
+            <button class="diff-btn" data-diff="Einsteiger" type="button">Einsteiger</button>
+            <button class="diff-btn" data-diff="Mittel" type="button">Mittel</button>
+            <button class="diff-btn" data-diff="Fortgeschritten" type="button">Fortgeschritten</button>
+          </div>
+        </div>
+        <div id="exercise-list-container" class="exercise-list-container"></div>
+      </section>
+
+      <!-- VIEW 3: AKKORDE -->
+      <section id="view-chords" class="view" aria-label="Akkord-Bibliothek">
+        <!-- Chord Detail Preview (with prominent Back & Strum button) -->
+        <div id="chord-detail-panel" class="chord-detail card hidden">
+          <div class="chord-detail-top">
+            <button id="btn-chord-back" class="pill-btn accent-soft" type="button">← Alle Akkorde</button>
+            <div class="chord-detail-meta">
+              <strong id="cd-short">Am7</strong>
+              <span id="cd-name">A-Moll-7</span>
+            </div>
+            <button id="btn-chord-strum" class="pill-btn accent-solid" type="button">🔊 Anschlagen</button>
+          </div>
+          <p id="cd-desc" class="ex-desc"></p>
+          <div class="fretboard-scroll">
+            <canvas id="chord-fretboard" aria-label="Akkord-Griffbrett"></canvas>
+          </div>
+        </div>
+
+        <!-- Search & Category Filters -->
+        <div class="chord-toolbar card">
+          <div class="chord-search-row">
+            <input id="chord-search" class="search-input" type="search" placeholder="Akkord suchen (z. B. Am7, F#, H7, sus4)…" autocomplete="off" spellcheck="false">
+            <span id="chord-count" class="badge">136</span>
+          </div>
+          <div id="chord-categories" class="category-scroll"></div>
+        </div>
+
+        <div id="chord-grid" class="chord-grid"></div>
+      </section>
+
+      <!-- VIEW 4: STIMMGERÄT -->
+      <section id="view-tuner" class="view" aria-label="Stimmgerät">
+        <div class="tuner-card card">
+          <div class="tuner-top">
+            <div>
+              <h2 class="view-heading">Optionales Stimmgerät</h2>
+              <p class="muted-sub">Standardmäßig deaktiviert — zum Üben ist kein Mikrofon nötig.</p>
+            </div>
+            <button id="btn-tuner-toggle" class="primary-action-btn compact" type="button">🎙 Einschalten</button>
+          </div>
+
+          <div class="tuner-display">
+            <div id="tuner-note" class="tuner-note">—</div>
+            <div class="tuner-metrics">
+              <span id="tuner-freq" class="mono-val">0.0 Hz</span>
+              <span id="tuner-cents" class="mono-val">Deaktiviert</span>
+            </div>
+            <div class="tuner-meter">
+              <div class="tuner-meter-zone"></div>
+              <div class="tuner-meter-center"></div>
+              <div id="tuner-needle" class="tuner-needle hidden"></div>
+            </div>
+            <p id="tuner-status" class="muted-sub">Tippe oben auf „Einschalten“ oder nutze unten die Referenztöne.</p>
+          </div>
+        </div>
+
+        <div class="card ref-tones-card">
+          <h3 class="section-label">Referenztöne zum Stimmen nach Gehör</h3>
+          <div id="ref-tones-grid" class="ref-tones-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Fixed Bottom Tab Bar (Safe Area Bottom for iPhone Home Indicator) -->
+    <nav class="bottom-nav" aria-label="Hauptnavigation">
+      <button class="nav-tab active" data-tab="practice" type="button">
+        <span class="nav-icon">🎸</span>
+        <span class="nav-label">Start / Üben</span>
+      </button>
+      <button class="nav-tab" data-tab="exercises" type="button">
+        <span class="nav-icon">📋</span>
+        <span class="nav-label">Übungsliste</span>
+      </button>
+      <button class="nav-tab" data-tab="chords" type="button">
+        <span class="nav-icon">🎵</span>
+        <span class="nav-label">Akkorde</span>
+      </button>
+      <button class="nav-tab" data-tab="tuner" type="button">
+        <span class="nav-icon">🎚️</span>
+        <span class="nav-label">Stimmgerät</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Fullscreen Modal: Scale/Progression Generator & JSON Import/Export -->
+  <div id="studio-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="studio-modal-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <button id="btn-close-studio" class="back-btn" type="button">
+          <span class="back-arrow">←</span>
+          <span>Zurück</span>
+        </button>
+        <h2 id="studio-modal-title" class="modal-title">Übungs-Studio</h2>
+        <span class="modal-spacer"></span>
+      </div>
+
+      <div class="modal-tabs" role="tablist">
+        <button class="modal-tab active" data-mtab="scale" type="button">Skalen</button>
+        <button class="modal-tab" data-mtab="prog" type="button">Progression</button>
+        <button class="modal-tab" data-mtab="json" type="button">JSON Import/Export</button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Scale Generator -->
+        <div id="mtab-scale" class="mtab-panel active">
+          <div class="form-grid">
+            <label class="field">
+              <span>Tonart (Grundton)</span>
+              <select id="gen-scale-root"></select>
+            </label>
+            <label class="field">
+              <span>Skala</span>
+              <select id="gen-scale-type"></select>
+            </label>
+            <label class="field">
+              <span>Pattern / Sequenz</span>
+              <select id="gen-scale-pattern"></select>
+            </label>
+            <label class="field">
+              <span>Start-Bund (Lage)</span>
+              <input id="gen-scale-fret" type="number" min="0" max="14" value="5">
+            </label>
+            <label class="field">
+              <span>Tempo (BPM)</span>
+              <input id="gen-scale-bpm" type="number" min="60" max="180" step="4" value="100">
+            </label>
+            <label class="field">
+              <span>Modus</span>
+              <select id="gen-scale-mode">
+                <option value="electric">E-Gitarre (JEM77)</option>
+                <option value="acoustic">Akustikgitarre</option>
+              </select>
+            </label>
+          </div>
+          <button id="btn-gen-scale" class="primary-action-btn full" type="button">✨ Skalen-Übung erzeugen &amp; öffnen</button>
+        </div>
+
+        <!-- Progression Generator -->
+        <div id="mtab-prog" class="mtab-panel">
+          <div class="form-grid">
+            <label class="field">
+              <span>Tonart</span>
+              <select id="gen-prog-root"></select>
+            </label>
+            <label class="field">
+              <span>Akkordfolge</span>
+              <select id="gen-prog-template"></select>
+            </label>
+            <label class="field">
+              <span>Begleit-Stil</span>
+              <select id="gen-prog-style"></select>
+            </label>
+            <label class="field">
+              <span>Tempo (BPM)</span>
+              <input id="gen-prog-bpm" type="number" min="60" max="160" step="4" value="92">
+            </label>
+          </div>
+          <button id="btn-gen-prog" class="primary-action-btn full" type="button">✨ Progression erzeugen &amp; öffnen</button>
+        </div>
+
+        <!-- JSON Import / Export -->
+        <div id="mtab-json" class="mtab-panel">
+          <div class="json-actions">
+            <label class="pill-btn accent-solid file-label">
+              📥 JSON-Datei wählen
+              <input id="json-file-input" type="file" accept=".json,application/json" hidden>
+            </label>
+            <button id="btn-json-export" class="pill-btn accent-soft" type="button">📤 Aktuelle exportieren</button>
+            <button id="btn-json-load-current" class="pill-btn accent-soft" type="button">📋 Aktuelle anzeigen</button>
+          </div>
+          <p class="muted-sub">100 % kompatibel mit der macOS-App (Exercise / ExerciseStep / TabNote). Gespeichert im lokalen Speicher (localStorage).</p>
+          <textarea id="json-textarea" class="json-textarea" rows="10" placeholder='JSON-Objekt oder Array [{"id": "...", "title": "...", "steps": [...]}] einfügen…'></textarea>
+          <div class="json-footer">
+            <span id="json-status" class="json-status"></span>
+            <button id="btn-json-import-text" class="primary-action-btn compact" type="button">Importieren</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

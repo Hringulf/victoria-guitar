@@ -1,0 +1,1449 @@
+/* Victoria Guitar Studio — iPhone 17 Pro PWA Stylesheet
+   Themes: Ibanez JEM77 BFP (Electric) & Acoustic Rosewood */
+
+:root,
+html[data-mode="electric"] {
+  --bg: #0b1021;
+  --bg-header: linear-gradient(135deg, #0d1633 0%, #142557 52%, #0c142e 100%);
+  --card: #141e38;
+  --card-elev: #1a2748;
+  --border: rgba(70, 125, 245, 0.28);
+  --accent: #2563eb;
+  --accent-bright: #60a5fa;
+  --accent-soft: rgba(37, 99, 235, 0.22);
+  --text: #f5f7ff;
+  --text-muted: #9db2d9;
+  --tab-bg: rgba(7, 11, 24, 0.65);
+  --nav-bg: rgba(11, 16, 33, 0.94);
+}
+
+html[data-mode="acoustic"] {
+  --bg: #17100c;
+  --bg-header: linear-gradient(135deg, #271a12 0%, #3a2618 52%, #22160f 100%);
+  --card: #241912;
+  --card-elev: #2f2118;
+  --border: rgba(217, 138, 54, 0.30);
+  --accent: #d98a36;
+  --accent-bright: #f5c06b;
+  --accent-soft: rgba(217, 138, 54, 0.22);
+  --text: #faf6f0;
+  --text-muted: #c9b5a0;
+  --tab-bg: rgba(16, 10, 7, 0.65);
+  --nav-bg: rgba(23, 16, 12, 0.94);
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  overscroll-behavior: none;
+  -webkit-text-size-adjust: 100%;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  width: 100%;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+/* ---------- Header (Dynamic Island Safe Area) ---------- */
+.app-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: calc(env(safe-area-inset-top, 0px) + 8px)
+           calc(env(safe-area-inset-right, 0px) + 12px)
+           9px
+           calc(env(safe-area-inset-left, 0px) + 12px);
+  background: var(--bg-header);
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 20;
+}
+
+.header-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--accent-soft);
+  color: var(--accent-bright);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 7px 11px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.back-btn:active {
+  transform: scale(0.96);
+  background: var(--accent);
+  color: #fff;
+}
+
+.back-arrow {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.brand-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  padding: 2px 4px 2px 0;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  min-width: 0;
+}
+
+.brand-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.brand-title {
+  font-size: 14.5px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brand-sub {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--accent-bright);
+  white-space: nowrap;
+}
+
+.mode-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.36);
+  padding: 3px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.mode-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 12.5px;
+  font-weight: 800;
+  padding: 7px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.mode-btn.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* ---------- iOS Audio Unlock Banner & Update Toast ---------- */
+.audio-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px calc(env(safe-area-inset-right, 0px) + 12px) 7px calc(env(safe-area-inset-left, 0px) + 12px);
+  background: rgba(37, 99, 235, 0.18);
+  border-bottom: 1px solid var(--border);
+  font-size: 11.5px;
+  color: var(--text);
+  flex-shrink: 0;
+}
+
+.audio-banner-btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 11.5px;
+  font-weight: 700;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.update-toast {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 14px;
+  background: #15803d;
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.update-toast button {
+  background: #fff;
+  color: #14532d;
+  border: none;
+  border-radius: 7px;
+  padding: 5px 10px;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+/* ---------- Main Scroll Viewport ---------- */
+.app-main {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  padding: 10px calc(env(safe-area-inset-right, 0px) + 12px) 16px calc(env(safe-area-inset-left, 0px) + 12px);
+}
+
+.view {
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.view.active {
+  display: flex;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 11px 12px;
+}
+
+/* ---------- Exercise Banner ---------- */
+.exercise-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.exercise-banner-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.exercise-banner-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.exercise-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ex-title {
+  margin: 0;
+  font-size: 16.5px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.ex-desc {
+  margin: 0;
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.35;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-bright);
+  font-size: 10.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ---------- Buttons & Pills ---------- */
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 9px;
+  padding: 7px 11px;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.pill-btn.accent-soft {
+  background: var(--accent-soft);
+  color: var(--accent-bright);
+  border-color: var(--border);
+}
+
+.pill-btn.accent-solid {
+  background: var(--accent);
+  color: #fff;
+}
+
+.icon-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--border);
+  color: #fbbf24;
+  border-radius: 9px;
+  width: 34px;
+  height: 34px;
+  font-size: 17px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* ---------- Compact Fretboard Options Strip ---------- */
+.options-strip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.options-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.compact-select {
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-size: 11.5px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.seg-mini {
+  display: inline-flex;
+  background: rgba(0, 0, 0, 0.30);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 2px;
+  flex-shrink: 0;
+}
+
+.seg-mini-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 5px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.seg-mini-btn.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.chip-btn {
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.chip-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent-bright);
+}
+
+.mini-btn {
+  background: var(--card-elev);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 9px;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* ---------- Fretboard Card ---------- */
+.fretboard-card {
+  padding: 6px;
+}
+
+.fretboard-scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 10px;
+}
+
+.fretboard-scroll canvas {
+  display: block;
+  touch-action: pan-x;
+}
+
+/* ---------- Synchronized Tablature ---------- */
+.tab-card {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.tab-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.section-label {
+  font-size: 11.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.tab-status-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.countin-pill {
+  background: var(--accent);
+  color: #fff;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 800;
+}
+
+.loop-pill {
+  background: var(--accent-soft);
+  color: var(--accent-bright);
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.mono-muted {
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.tab-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  background: var(--tab-bg);
+  border-radius: 10px;
+  padding: 6px 4px;
+}
+
+.tab-grid {
+  display: inline-flex;
+  align-items: stretch;
+}
+
+.tab-header-col {
+  display: flex;
+  flex-direction: column;
+  width: 34px;
+  flex-shrink: 0;
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: 6px 0 0 6px;
+}
+
+.tab-h-cell {
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.tab-h-str {
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 10.5px;
+  font-weight: 800;
+  color: var(--accent-bright);
+}
+
+.tab-step-col {
+  width: 46px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  border-radius: 7px;
+  position: relative;
+  border: 1.5px solid transparent;
+}
+
+.tab-step-col.in-loop {
+  background: rgba(37, 99, 235, 0.12);
+}
+
+.tab-step-col.active {
+  background: var(--accent-soft);
+  border-color: var(--accent-bright);
+}
+
+.tab-chord-row {
+  height: 18px;
+  font-size: 10.5px;
+  font-weight: 800;
+  color: var(--accent-bright);
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.ab-tag {
+  font-size: 8.5px;
+  font-weight: 900;
+  padding: 0 4px;
+  border-radius: 4px;
+  color: #fff;
+}
+
+.ab-tag.a { background: #16a34a; }
+.ab-tag.b { background: #ea580c; }
+
+.tab-strum-row {
+  height: 18px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+}
+
+.tab-step-col.active .tab-strum-row {
+  color: #fff;
+}
+
+.tab-strings-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.tab-str-cell {
+  height: 18px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.tab-str-cell::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.tab-fret-pill {
+  position: relative;
+  z-index: 1;
+  background: #1f2937;
+  color: #f9fafb;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 0 4px;
+  border-radius: 4px;
+  line-height: 15px;
+}
+
+.tab-step-col.active .tab-fret-pill {
+  background: var(--accent);
+  color: #fff;
+}
+
+.tab-beat-row {
+  height: 18px;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 10.5px;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+}
+
+.tab-step-col.active .tab-beat-row {
+  color: var(--accent-bright);
+  font-weight: 800;
+}
+
+/* ---------- Prominent Mobile Transport & Tempo Controls ---------- */
+.controls-card {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.seg-full {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: rgba(0, 0, 0, 0.32);
+  padding: 3px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.seg-full-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 8px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.seg-full-btn.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.transport-row {
+  display: flex;
+  gap: 8px;
+}
+
+.primary-action-btn {
+  flex: 1;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 11px;
+  padding: 12px 14px;
+  font-size: 14.5px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.primary-action-btn.compact {
+  flex: 0 0 auto;
+  padding: 9px 14px;
+  font-size: 13px;
+}
+
+.primary-action-btn.full {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.primary-action-btn:active {
+  transform: scale(0.98);
+}
+
+.secondary-action-btn {
+  background: rgba(255, 255, 255, 0.09);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 12px 14px;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.tempo-box {
+  background: rgba(0, 0, 0, 0.24);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tempo-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tempo-readout {
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--accent-bright);
+}
+
+.tempo-slider {
+  width: 100%;
+  height: 28px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.tempo-presets {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+
+.tempo-preset-btn {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 7px 4px;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.tempo-preset-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent-bright);
+}
+
+.tools-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.speed-config {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  padding: 9px;
+  background: rgba(0, 0, 0, 0.24);
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.speed-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  font-size: 10.5px;
+  color: var(--text-muted);
+}
+
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-weight: 800;
+  font-size: 12px;
+  color: var(--accent-bright);
+}
+
+.stepper button {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--card-elev);
+  color: #fff;
+  font-weight: 800;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ---------- Exercise List View ---------- */
+.list-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.list-toolbar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.list-toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.view-heading {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.muted-sub {
+  margin: 0;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.difficulty-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+
+.diff-btn {
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 4px;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.diff-btn.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.exercise-list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cat-group-title {
+  margin: 0 0 6px 4px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-bright);
+}
+
+.ex-list-items {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.ex-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 11px 12px;
+  cursor: pointer;
+}
+
+.ex-card.selected {
+  border-color: var(--accent-bright);
+  background: var(--accent-soft);
+}
+
+.ex-card-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.ex-card-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 3px;
+}
+
+.ex-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.ex-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ---------- Chord Library View ---------- */
+.chord-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chord-detail-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.chord-detail-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.chord-detail-meta strong {
+  font-size: 18px;
+  color: var(--accent-bright);
+}
+
+.chord-detail-meta span {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.chord-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.chord-search-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-input {
+  flex: 1;
+  background: rgba(0, 0, 0, 0.34);
+  color: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 9px 12px;
+  font-size: 14px;
+}
+
+.category-scroll {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.category-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.chord-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(154px, 1fr));
+  gap: 9px;
+}
+
+.chord-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.chord-card.selected {
+  border-color: var(--accent-bright);
+  background: var(--accent-soft);
+}
+
+.chord-card-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chord-card-short {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--accent-bright);
+}
+
+.chord-card-cat {
+  font-size: 9px;
+  color: var(--text-muted);
+  background: rgba(255, 255, 255, 0.07);
+  padding: 2px 5px;
+  border-radius: 6px;
+}
+
+.chord-card-name {
+  font-size: 11px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+}
+
+/* ---------- Tuner View ---------- */
+.tuner-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.tuner-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+}
+
+.tuner-note {
+  font-size: 56px;
+  font-weight: 900;
+  color: var(--accent-bright);
+  line-height: 1;
+}
+
+.tuner-note.in-tune {
+  color: #4ade80;
+}
+
+.tuner-metrics {
+  display: flex;
+  gap: 18px;
+}
+
+.mono-val {
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.tuner-meter {
+  position: relative;
+  width: 100%;
+  max-width: 360px;
+  height: 40px;
+  background: rgba(0, 0, 0, 0.38);
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.tuner-meter-zone {
+  position: absolute;
+  left: 45%;
+  width: 10%;
+  top: 0;
+  bottom: 0;
+  background: rgba(74, 222, 128, 0.22);
+}
+
+.tuner-meter-center {
+  position: absolute;
+  left: 50%;
+  top: 4px;
+  bottom: 4px;
+  width: 2px;
+  background: #4ade80;
+  transform: translateX(-50%);
+}
+
+.tuner-needle {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  width: 5px;
+  border-radius: 3px;
+  background: var(--accent-bright);
+  left: 50%;
+  transform: translateX(-50%);
+  transition: left 0.08s linear;
+}
+
+.ref-tones-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ref-tones-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.ref-tone-btn {
+  background: rgba(0, 0, 0, 0.28);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 6px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  cursor: pointer;
+}
+
+.ref-tone-btn strong {
+  font-size: 18px;
+  color: var(--accent-bright);
+}
+
+.ref-tone-btn span {
+  font-size: 10px;
+  color: var(--text-muted);
+  font-family: ui-monospace, SFMono-Regular, monospace;
+}
+
+/* ---------- Fixed Bottom Tab Bar (Safe Area Bottom) ---------- */
+.bottom-nav {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: var(--nav-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid var(--border);
+  padding: 6px
+           calc(env(safe-area-inset-right, 0px) + 6px)
+           calc(env(safe-area-inset-bottom, 0px) + 6px)
+           calc(env(safe-area-inset-left, 0px) + 6px);
+  flex-shrink: 0;
+  z-index: 30;
+}
+
+.nav-tab {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 4px 2px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.nav-tab.active {
+  color: var(--accent-bright);
+  background: var(--accent-soft);
+}
+
+.nav-icon {
+  font-size: 18px;
+  line-height: 1.1;
+}
+
+.nav-label {
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+/* ---------- Modal Sheet (Generator & JSON Import/Export) ---------- */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(3, 6, 15, 0.76);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 100;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.modal-sheet {
+  width: 100%;
+  max-width: 680px;
+  max-height: 92dvh;
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  border-radius: 18px 18px 0 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 12px);
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  background: var(--bg-header);
+  border-bottom: 1px solid var(--border);
+}
+
+.modal-title {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 800;
+}
+
+.modal-spacer {
+  width: 68px;
+}
+
+.modal-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  padding: 10px 14px 4px;
+}
+
+.modal-tab {
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 8px 6px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.modal-tab.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.modal-body {
+  overflow-y: auto;
+  padding: 12px 14px;
+}
+
+.mtab-panel {
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mtab-panel.active {
+  display: flex;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.field select,
+.field input {
+  background: var(--card);
+  color: #fff;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 9px 10px;
+  font-size: 13.5px;
+}
+
+.json-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.file-label {
+  display: inline-flex;
+}
+
+.json-textarea {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.35);
+  color: #e2e8f0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 11.5px;
+  resize: vertical;
+}
+
+.json-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.json-status {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.json-status.ok { color: #4ade80; }
+.json-status.err { color: #f87171; }
+
+/* ---------- Desktop / Tablet & iPhone Landscape Header ---------- */
+@media (min-width: 680px) {
+  .app-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .mode-switch {
+    width: auto;
+    min-width: 280px;
+  }
+}
+
+/* ---------- iPhone 17 Pro Landscape Optimization ---------- */
+@media (orientation: landscape) and (max-height: 540px) {
+  .app-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: calc(env(safe-area-inset-top, 0px) + 4px);
+    padding-bottom: 5px;
+  }
+
+  .mode-switch {
+    width: auto;
+    min-width: 250px;
+  }
+
+  .mode-btn {
+    font-size: 11.5px;
+    padding: 5px 10px;
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .exercise-banner {
+    padding: 7px 10px;
+    gap: 4px;
+  }
+
+  .ex-desc {
+    display: none;
+  }
+
+  .bottom-nav {
+    padding-top: 3px;
+    padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 3px);
+  }
+
+  .nav-tab {
+    flex-direction: row;
+    justify-content: center;
+    gap: 5px;
+    padding: 5px 6px;
+  }
+
+  .nav-icon {
+    font-size: 14px;
+  }
+
+  .ref-tones-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
