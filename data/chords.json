@@ -1,0 +1,3988 @@
+[
+  {
+    "id": "open-c",
+    "name": "C-Dur (Offen)",
+    "shortName": "C",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      3,
+      2,
+      0,
+      1,
+      0
+    ],
+    "fingers": [
+      0,
+      3,
+      2,
+      0,
+      1,
+      0
+    ],
+    "rootString": 5,
+    "description": "Klassischer offener C-Dur-Griff ab der A-Saite."
+  },
+  {
+    "id": "open-d",
+    "name": "D-Dur (Offen)",
+    "shortName": "D",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      -1,
+      0,
+      2,
+      3,
+      2
+    ],
+    "fingers": [
+      0,
+      0,
+      0,
+      1,
+      3,
+      2
+    ],
+    "rootString": 4,
+    "description": "Heller offener D-Dur-Akkord über die vier hohen Saiten."
+  },
+  {
+    "id": "open-e",
+    "name": "E-Dur (Offen)",
+    "shortName": "E",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      0,
+      2,
+      2,
+      1,
+      0,
+      0
+    ],
+    "fingers": [
+      0,
+      2,
+      3,
+      1,
+      0,
+      0
+    ],
+    "rootString": 6,
+    "description": "Voller offener E-Dur-Akkord über alle 6 Saiten."
+  },
+  {
+    "id": "open-g",
+    "name": "G-Dur (Offen)",
+    "shortName": "G",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      3,
+      2,
+      0,
+      0,
+      0,
+      3
+    ],
+    "fingers": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      3
+    ],
+    "rootString": 6,
+    "description": "Strahlender offener G-Dur-Akkord über alle 6 Saiten."
+  },
+  {
+    "id": "open-a",
+    "name": "A-Dur (Offen)",
+    "shortName": "A",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      0,
+      2,
+      2,
+      2,
+      0
+    ],
+    "fingers": [
+      0,
+      0,
+      1,
+      2,
+      3,
+      0
+    ],
+    "rootString": 5,
+    "description": "Kompakter offener A-Dur-Griff im 2. Bund."
+  },
+  {
+    "id": "open-am",
+    "name": "A-Moll (Offen)",
+    "shortName": "Am",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      0,
+      2,
+      2,
+      1,
+      0
+    ],
+    "fingers": [
+      0,
+      0,
+      2,
+      3,
+      1,
+      0
+    ],
+    "rootString": 5,
+    "description": "Warmer offener A-Moll-Akkord ab der A-Saite."
+  },
+  {
+    "id": "open-dm",
+    "name": "D-Moll (Offen)",
+    "shortName": "Dm",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      -1,
+      0,
+      2,
+      3,
+      1
+    ],
+    "fingers": [
+      0,
+      0,
+      0,
+      2,
+      3,
+      1
+    ],
+    "rootString": 4,
+    "description": "Ausdrucksstarker offener D-Moll-Akkord."
+  },
+  {
+    "id": "open-em",
+    "name": "E-Moll (Offen)",
+    "shortName": "Em",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      0,
+      2,
+      2,
+      0,
+      0,
+      0
+    ],
+    "fingers": [
+      0,
+      2,
+      3,
+      0,
+      0,
+      0
+    ],
+    "rootString": 6,
+    "description": "Der einfachste volle Moll-Akkord über alle 6 Saiten."
+  },
+  {
+    "id": "open-c7",
+    "name": "C7 (Offen)",
+    "shortName": "C7",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      3,
+      2,
+      3,
+      1,
+      0
+    ],
+    "fingers": [
+      0,
+      3,
+      2,
+      4,
+      1,
+      0
+    ],
+    "rootString": 5,
+    "description": "Dominantseptakkord C7 mit kleinem Finger auf der G-Saite."
+  },
+  {
+    "id": "open-d7",
+    "name": "D7 (Offen)",
+    "shortName": "D7",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      -1,
+      0,
+      2,
+      1,
+      2
+    ],
+    "fingers": [
+      0,
+      0,
+      0,
+      2,
+      1,
+      3
+    ],
+    "rootString": 4,
+    "description": "Klassisches D7-Dreieck in der 1./2. Lage."
+  },
+  {
+    "id": "open-e7",
+    "name": "E7 (Offen)",
+    "shortName": "E7",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      0,
+      2,
+      0,
+      1,
+      0,
+      0
+    ],
+    "fingers": [
+      0,
+      2,
+      0,
+      1,
+      0,
+      0
+    ],
+    "rootString": 6,
+    "description": "Offener Blues-Dominantakkord E7 mit nur 2 Fingern."
+  },
+  {
+    "id": "open-g7",
+    "name": "G7 (Offen)",
+    "shortName": "G7",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      3,
+      2,
+      0,
+      0,
+      0,
+      1
+    ],
+    "fingers": [
+      3,
+      2,
+      0,
+      0,
+      0,
+      1
+    ],
+    "rootString": 6,
+    "description": "Offener G7-Griff mit starker Auflösungstendenz nach C."
+  },
+  {
+    "id": "open-a7",
+    "name": "A7 (Offen)",
+    "shortName": "A7",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      0,
+      2,
+      0,
+      2,
+      0
+    ],
+    "fingers": [
+      0,
+      0,
+      2,
+      0,
+      3,
+      0
+    ],
+    "rootString": 5,
+    "description": "Luftiger offener A7-Akkord für Blues und Folk."
+  },
+  {
+    "id": "open-b7",
+    "name": "H7 / B7 (Offen)",
+    "shortName": "B7",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      2,
+      1,
+      2,
+      0,
+      2
+    ],
+    "fingers": [
+      0,
+      2,
+      1,
+      3,
+      0,
+      4
+    ],
+    "rootString": 5,
+    "description": "Klassischer offener H7/B7-Akkord — ideal vor E-Moll/E-Dur."
+  },
+  {
+    "id": "open-cmaj7",
+    "name": "Cmaj7 (Offen)",
+    "shortName": "Cmaj7",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      3,
+      2,
+      0,
+      0,
+      0
+    ],
+    "fingers": [
+      0,
+      3,
+      2,
+      0,
+      0,
+      0
+    ],
+    "rootString": 5,
+    "description": "Schwebender Cmaj7-Klang durch offene H/B-Saite."
+  },
+  {
+    "id": "open-dmaj7",
+    "name": "Dmaj7 (Offen)",
+    "shortName": "Dmaj7",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      -1,
+      0,
+      2,
+      2,
+      2
+    ],
+    "fingers": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "rootString": 4,
+    "description": "Sanfter Dmaj7-Akkord als kleiner Teil-Barrée im 2. Bund."
+  },
+  {
+    "id": "open-fmaj7",
+    "name": "Fmaj7 (Offen)",
+    "shortName": "Fmaj7",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      -1,
+      3,
+      2,
+      1,
+      0
+    ],
+    "fingers": [
+      0,
+      0,
+      3,
+      2,
+      1,
+      0
+    ],
+    "rootString": 4,
+    "description": "Bequeme offene F-Alternative mit klingender hoher e-Saite."
+  },
+  {
+    "id": "open-amaj7",
+    "name": "Amaj7 (Offen)",
+    "shortName": "Amaj7",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      0,
+      2,
+      1,
+      2,
+      0
+    ],
+    "fingers": [
+      0,
+      0,
+      2,
+      1,
+      3,
+      0
+    ],
+    "rootString": 5,
+    "description": "Warmer, jazziger offener Amaj7-Griff."
+  },
+  {
+    "id": "open-am7",
+    "name": "Am7 (Offen)",
+    "shortName": "Am7",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      0,
+      2,
+      0,
+      1,
+      0
+    ],
+    "fingers": [
+      0,
+      0,
+      2,
+      0,
+      1,
+      0
+    ],
+    "rootString": 5,
+    "description": "Offener A-Moll-7 — weich und vielseitig."
+  },
+  {
+    "id": "open-dm7",
+    "name": "Dm7 (Offen)",
+    "shortName": "Dm7",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      -1,
+      0,
+      2,
+      1,
+      1
+    ],
+    "fingers": [
+      0,
+      0,
+      0,
+      2,
+      1,
+      1
+    ],
+    "rootString": 4,
+    "description": "Offener D-Moll-7 mit Zeigefinger über h- und e-Saite."
+  },
+  {
+    "id": "open-em7",
+    "name": "Em7 (Offen)",
+    "shortName": "Em7",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      0,
+      2,
+      2,
+      0,
+      3,
+      0
+    ],
+    "fingers": [
+      0,
+      1,
+      2,
+      0,
+      4,
+      0
+    ],
+    "rootString": 6,
+    "description": "Moderner Pop-/Akustik-Em7 mit D auf der H/B-Saite."
+  },
+  {
+    "id": "open-cadd9",
+    "name": "Cadd9 (Offen)",
+    "shortName": "Cadd9",
+    "mode": "both",
+    "category": "Offene Akkorde",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      3,
+      2,
+      0,
+      3,
+      3
+    ],
+    "fingers": [
+      0,
+      2,
+      1,
+      0,
+      3,
+      4
+    ],
+    "rootString": 5,
+    "description": "Beliebter Pop-/Rock-Griff — perfekter Wechsel mit G-Dur."
+  },
+  {
+    "id": "maj-c",
+    "name": "C-Dur",
+    "shortName": "C",
+    "mode": "both",
+    "category": "Dur",
+    "baseFret": 3,
+    "frets": [
+      -1,
+      3,
+      5,
+      5,
+      5,
+      3
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      3,
+      3,
+      1
+    ],
+    "rootString": 5,
+    "description": "Kompakter C-Dur-Akkord im A-Typ-Shape (Grundton auf A-Saite).",
+    "barre": {
+      "fret": 3,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj-c#",
+    "name": "C#-Dur",
+    "shortName": "C#",
+    "mode": "both",
+    "category": "Dur",
+    "baseFret": 4,
+    "frets": [
+      -1,
+      4,
+      6,
+      6,
+      6,
+      4
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      3,
+      3,
+      1
+    ],
+    "rootString": 5,
+    "description": "Kompakter C#-Dur-Akkord im A-Typ-Shape (Grundton auf A-Saite).",
+    "barre": {
+      "fret": 4,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj-d",
+    "name": "D-Dur",
+    "shortName": "D",
+    "mode": "both",
+    "category": "Dur",
+    "baseFret": 5,
+    "frets": [
+      -1,
+      5,
+      7,
+      7,
+      7,
+      5
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      3,
+      3,
+      1
+    ],
+    "rootString": 5,
+    "description": "Kompakter D-Dur-Akkord im A-Typ-Shape (Grundton auf A-Saite).",
+    "barre": {
+      "fret": 5,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj-eb",
+    "name": "Eb-Dur",
+    "shortName": "Eb",
+    "mode": "both",
+    "category": "Dur",
+    "baseFret": 6,
+    "frets": [
+      -1,
+      6,
+      8,
+      8,
+      8,
+      6
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      3,
+      3,
+      1
+    ],
+    "rootString": 5,
+    "description": "Kompakter Eb-Dur-Akkord im A-Typ-Shape (Grundton auf A-Saite).",
+    "barre": {
+      "fret": 6,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj-e",
+    "name": "E-Dur",
+    "shortName": "E",
+    "mode": "both",
+    "category": "Dur",
+    "baseFret": 7,
+    "frets": [
+      -1,
+      7,
+      9,
+      9,
+      9,
+      7
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      3,
+      3,
+      1
+    ],
+    "rootString": 5,
+    "description": "Kompakter E-Dur-Akkord im A-Typ-Shape (Grundton auf A-Saite).",
+    "barre": {
+      "fret": 7,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj-f",
+    "name": "F-Dur",
+    "shortName": "F",
+    "mode": "both",
+    "category": "Dur",
+    "baseFret": 1,
+    "frets": [
+      1,
+      3,
+      3,
+      2,
+      1,
+      1
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Vollgriffiger F-Dur-Akkord im E-Typ-Shape (Grundton auf E-Saite).",
+    "barre": {
+      "fret": 1,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj-f#",
+    "name": "F#-Dur",
+    "shortName": "F#",
+    "mode": "both",
+    "category": "Dur",
+    "baseFret": 2,
+    "frets": [
+      2,
+      4,
+      4,
+      3,
+      2,
+      2
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Vollgriffiger F#-Dur-Akkord im E-Typ-Shape (Grundton auf E-Saite).",
+    "barre": {
+      "fret": 2,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj-g",
+    "name": "G-Dur",
+    "shortName": "G",
+    "mode": "both",
+    "category": "Dur",
+    "baseFret": 3,
+    "frets": [
+      3,
+      5,
+      5,
+      4,
+      3,
+      3
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Vollgriffiger G-Dur-Akkord im E-Typ-Shape (Grundton auf E-Saite).",
+    "barre": {
+      "fret": 3,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj-ab",
+    "name": "Ab-Dur",
+    "shortName": "Ab",
+    "mode": "both",
+    "category": "Dur",
+    "baseFret": 4,
+    "frets": [
+      4,
+      6,
+      6,
+      5,
+      4,
+      4
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Vollgriffiger Ab-Dur-Akkord im E-Typ-Shape (Grundton auf E-Saite).",
+    "barre": {
+      "fret": 4,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj-a",
+    "name": "A-Dur",
+    "shortName": "A",
+    "mode": "both",
+    "category": "Dur",
+    "baseFret": 5,
+    "frets": [
+      5,
+      7,
+      7,
+      6,
+      5,
+      5
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Vollgriffiger A-Dur-Akkord im E-Typ-Shape (Grundton auf E-Saite).",
+    "barre": {
+      "fret": 5,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj-bb",
+    "name": "Bb-Dur",
+    "shortName": "Bb",
+    "mode": "both",
+    "category": "Dur",
+    "baseFret": 6,
+    "frets": [
+      6,
+      8,
+      8,
+      7,
+      6,
+      6
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Vollgriffiger Bb-Dur-Akkord im E-Typ-Shape (Grundton auf E-Saite).",
+    "barre": {
+      "fret": 6,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj-b",
+    "name": "B-Dur",
+    "shortName": "B",
+    "mode": "both",
+    "category": "Dur",
+    "baseFret": 7,
+    "frets": [
+      7,
+      9,
+      9,
+      8,
+      7,
+      7
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Vollgriffiger B-Dur-Akkord im E-Typ-Shape (Grundton auf E-Saite).",
+    "barre": {
+      "fret": 7,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min-cm",
+    "name": "C-Moll",
+    "shortName": "Cm",
+    "mode": "both",
+    "category": "Moll",
+    "baseFret": 3,
+    "frets": [
+      -1,
+      3,
+      5,
+      5,
+      4,
+      3
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      2,
+      1
+    ],
+    "rootString": 5,
+    "description": "Klassischer C-Moll-Akkord im A-Moll-Shape.",
+    "barre": {
+      "fret": 3,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min-c#m",
+    "name": "C#-Moll",
+    "shortName": "C#m",
+    "mode": "both",
+    "category": "Moll",
+    "baseFret": 4,
+    "frets": [
+      -1,
+      4,
+      6,
+      6,
+      5,
+      4
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      2,
+      1
+    ],
+    "rootString": 5,
+    "description": "Klassischer C#-Moll-Akkord im A-Moll-Shape.",
+    "barre": {
+      "fret": 4,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min-dm",
+    "name": "D-Moll",
+    "shortName": "Dm",
+    "mode": "both",
+    "category": "Moll",
+    "baseFret": 5,
+    "frets": [
+      -1,
+      5,
+      7,
+      7,
+      6,
+      5
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      2,
+      1
+    ],
+    "rootString": 5,
+    "description": "Klassischer D-Moll-Akkord im A-Moll-Shape.",
+    "barre": {
+      "fret": 5,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min-ebm",
+    "name": "Eb-Moll",
+    "shortName": "Ebm",
+    "mode": "both",
+    "category": "Moll",
+    "baseFret": 6,
+    "frets": [
+      -1,
+      6,
+      8,
+      8,
+      7,
+      6
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      2,
+      1
+    ],
+    "rootString": 5,
+    "description": "Klassischer Eb-Moll-Akkord im A-Moll-Shape.",
+    "barre": {
+      "fret": 6,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min-em",
+    "name": "E-Moll",
+    "shortName": "Em",
+    "mode": "both",
+    "category": "Moll",
+    "baseFret": 7,
+    "frets": [
+      -1,
+      7,
+      9,
+      9,
+      8,
+      7
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      2,
+      1
+    ],
+    "rootString": 5,
+    "description": "Klassischer E-Moll-Akkord im A-Moll-Shape.",
+    "barre": {
+      "fret": 7,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min-fm",
+    "name": "F-Moll",
+    "shortName": "Fm",
+    "mode": "both",
+    "category": "Moll",
+    "baseFret": 1,
+    "frets": [
+      1,
+      3,
+      3,
+      1,
+      1,
+      1
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      1,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Ausdrucksstarker F-Moll-Akkord im E-Moll-Shape.",
+    "barre": {
+      "fret": 1,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min-f#m",
+    "name": "F#-Moll",
+    "shortName": "F#m",
+    "mode": "both",
+    "category": "Moll",
+    "baseFret": 2,
+    "frets": [
+      2,
+      4,
+      4,
+      2,
+      2,
+      2
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      1,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Ausdrucksstarker F#-Moll-Akkord im E-Moll-Shape.",
+    "barre": {
+      "fret": 2,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min-gm",
+    "name": "G-Moll",
+    "shortName": "Gm",
+    "mode": "both",
+    "category": "Moll",
+    "baseFret": 3,
+    "frets": [
+      3,
+      5,
+      5,
+      3,
+      3,
+      3
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      1,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Ausdrucksstarker G-Moll-Akkord im E-Moll-Shape.",
+    "barre": {
+      "fret": 3,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min-abm",
+    "name": "Ab-Moll",
+    "shortName": "Abm",
+    "mode": "both",
+    "category": "Moll",
+    "baseFret": 4,
+    "frets": [
+      4,
+      6,
+      6,
+      4,
+      4,
+      4
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      1,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Ausdrucksstarker Ab-Moll-Akkord im E-Moll-Shape.",
+    "barre": {
+      "fret": 4,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min-am",
+    "name": "A-Moll",
+    "shortName": "Am",
+    "mode": "both",
+    "category": "Moll",
+    "baseFret": 5,
+    "frets": [
+      5,
+      7,
+      7,
+      5,
+      5,
+      5
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      1,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Ausdrucksstarker A-Moll-Akkord im E-Moll-Shape.",
+    "barre": {
+      "fret": 5,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min-bbm",
+    "name": "Bb-Moll",
+    "shortName": "Bbm",
+    "mode": "both",
+    "category": "Moll",
+    "baseFret": 6,
+    "frets": [
+      6,
+      8,
+      8,
+      6,
+      6,
+      6
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      1,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Ausdrucksstarker Bb-Moll-Akkord im E-Moll-Shape.",
+    "barre": {
+      "fret": 6,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min-bm",
+    "name": "B-Moll",
+    "shortName": "Bm",
+    "mode": "both",
+    "category": "Moll",
+    "baseFret": 2,
+    "frets": [
+      -1,
+      2,
+      4,
+      4,
+      3,
+      2
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      2,
+      1
+    ],
+    "rootString": 5,
+    "description": "Klassischer B-Moll-Akkord im A-Moll-Shape.",
+    "barre": {
+      "fret": 2,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "dom7-c7",
+    "name": "C7 (Dominant)",
+    "shortName": "C7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 3,
+    "frets": [
+      -1,
+      3,
+      5,
+      3,
+      5,
+      3
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      1,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Dominantseptakkord C7 (A7-Shape) mit klarer Septime.",
+    "barre": {
+      "fret": 3,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj7-cmaj7",
+    "name": "Cmaj7 (Große Septime)",
+    "shortName": "Cmaj7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 3,
+    "frets": [
+      -1,
+      3,
+      5,
+      4,
+      5,
+      3
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      2,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Warmer Cmaj7-Griff (Amaj7-Shape) für Jazz, Soul & Balladen.",
+    "barre": {
+      "fret": 3,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min7-cm7",
+    "name": "Cm7 (Moll-Septime)",
+    "shortName": "Cm7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 3,
+    "frets": [
+      -1,
+      3,
+      5,
+      3,
+      4,
+      3
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      1,
+      2,
+      1
+    ],
+    "rootString": 5,
+    "description": "Vielseitiger Cm7-Griff (Am7-Barrée-Shape).",
+    "barre": {
+      "fret": 3,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "dom7-c#7",
+    "name": "C#7 (Dominant)",
+    "shortName": "C#7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 4,
+    "frets": [
+      -1,
+      4,
+      6,
+      4,
+      6,
+      4
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      1,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Dominantseptakkord C#7 (A7-Shape) mit klarer Septime.",
+    "barre": {
+      "fret": 4,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj7-c#maj7",
+    "name": "C#maj7 (Große Septime)",
+    "shortName": "C#maj7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 4,
+    "frets": [
+      -1,
+      4,
+      6,
+      5,
+      6,
+      4
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      2,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Warmer C#maj7-Griff (Amaj7-Shape) für Jazz, Soul & Balladen.",
+    "barre": {
+      "fret": 4,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min7-c#m7",
+    "name": "C#m7 (Moll-Septime)",
+    "shortName": "C#m7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 4,
+    "frets": [
+      -1,
+      4,
+      6,
+      4,
+      5,
+      4
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      1,
+      2,
+      1
+    ],
+    "rootString": 5,
+    "description": "Vielseitiger C#m7-Griff (Am7-Barrée-Shape).",
+    "barre": {
+      "fret": 4,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "dom7-d7",
+    "name": "D7 (Dominant)",
+    "shortName": "D7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 5,
+    "frets": [
+      -1,
+      5,
+      7,
+      5,
+      7,
+      5
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      1,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Dominantseptakkord D7 (A7-Shape) mit klarer Septime.",
+    "barre": {
+      "fret": 5,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj7-dmaj7",
+    "name": "Dmaj7 (Große Septime)",
+    "shortName": "Dmaj7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 5,
+    "frets": [
+      -1,
+      5,
+      7,
+      6,
+      7,
+      5
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      2,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Warmer Dmaj7-Griff (Amaj7-Shape) für Jazz, Soul & Balladen.",
+    "barre": {
+      "fret": 5,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min7-dm7",
+    "name": "Dm7 (Moll-Septime)",
+    "shortName": "Dm7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 5,
+    "frets": [
+      -1,
+      5,
+      7,
+      5,
+      6,
+      5
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      1,
+      2,
+      1
+    ],
+    "rootString": 5,
+    "description": "Vielseitiger Dm7-Griff (Am7-Barrée-Shape).",
+    "barre": {
+      "fret": 5,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "dom7-eb7",
+    "name": "Eb7 (Dominant)",
+    "shortName": "Eb7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 6,
+    "frets": [
+      -1,
+      6,
+      8,
+      6,
+      8,
+      6
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      1,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Dominantseptakkord Eb7 (A7-Shape) mit klarer Septime.",
+    "barre": {
+      "fret": 6,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj7-ebmaj7",
+    "name": "Ebmaj7 (Große Septime)",
+    "shortName": "Ebmaj7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 6,
+    "frets": [
+      -1,
+      6,
+      8,
+      7,
+      8,
+      6
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      2,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Warmer Ebmaj7-Griff (Amaj7-Shape) für Jazz, Soul & Balladen.",
+    "barre": {
+      "fret": 6,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min7-ebm7",
+    "name": "Ebm7 (Moll-Septime)",
+    "shortName": "Ebm7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 6,
+    "frets": [
+      -1,
+      6,
+      8,
+      6,
+      7,
+      6
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      1,
+      2,
+      1
+    ],
+    "rootString": 5,
+    "description": "Vielseitiger Ebm7-Griff (Am7-Barrée-Shape).",
+    "barre": {
+      "fret": 6,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "dom7-e7",
+    "name": "E7 (Dominant)",
+    "shortName": "E7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 7,
+    "frets": [
+      -1,
+      7,
+      9,
+      7,
+      9,
+      7
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      1,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Dominantseptakkord E7 (A7-Shape) mit klarer Septime.",
+    "barre": {
+      "fret": 7,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj7-emaj7",
+    "name": "Emaj7 (Große Septime)",
+    "shortName": "Emaj7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 7,
+    "frets": [
+      -1,
+      7,
+      9,
+      8,
+      9,
+      7
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      2,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Warmer Emaj7-Griff (Amaj7-Shape) für Jazz, Soul & Balladen.",
+    "barre": {
+      "fret": 7,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min7-em7",
+    "name": "Em7 (Moll-Septime)",
+    "shortName": "Em7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 7,
+    "frets": [
+      -1,
+      7,
+      9,
+      7,
+      8,
+      7
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      1,
+      2,
+      1
+    ],
+    "rootString": 5,
+    "description": "Vielseitiger Em7-Griff (Am7-Barrée-Shape).",
+    "barre": {
+      "fret": 7,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "dom7-f7",
+    "name": "F7 (Dominant)",
+    "shortName": "F7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 1,
+    "frets": [
+      1,
+      3,
+      1,
+      2,
+      1,
+      1
+    ],
+    "fingers": [
+      1,
+      3,
+      1,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Dominantseptakkord F7 (E7-Shape) für Blues, Rock & Funk.",
+    "barre": {
+      "fret": 1,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj7-fmaj7",
+    "name": "Fmaj7 (Große Septime)",
+    "shortName": "Fmaj7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 1,
+    "frets": [
+      1,
+      -1,
+      2,
+      2,
+      1,
+      -1
+    ],
+    "fingers": [
+      1,
+      0,
+      3,
+      4,
+      2,
+      0
+    ],
+    "rootString": 6,
+    "description": "Elegantes Fmaj7-Voicing mit Grundton auf der tiefen E-Saite."
+  },
+  {
+    "id": "min7-fm7",
+    "name": "Fm7 (Moll-Septime)",
+    "shortName": "Fm7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 1,
+    "frets": [
+      1,
+      3,
+      1,
+      1,
+      1,
+      1
+    ],
+    "fingers": [
+      1,
+      3,
+      1,
+      1,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Geschmeidiger Fm7-Griff (Em7-Barrée-Shape).",
+    "barre": {
+      "fret": 1,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "dom7-f#7",
+    "name": "F#7 (Dominant)",
+    "shortName": "F#7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 2,
+    "frets": [
+      2,
+      4,
+      2,
+      3,
+      2,
+      2
+    ],
+    "fingers": [
+      1,
+      3,
+      1,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Dominantseptakkord F#7 (E7-Shape) für Blues, Rock & Funk.",
+    "barre": {
+      "fret": 2,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj7-f#maj7",
+    "name": "F#maj7 (Große Septime)",
+    "shortName": "F#maj7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 2,
+    "frets": [
+      2,
+      -1,
+      3,
+      3,
+      2,
+      -1
+    ],
+    "fingers": [
+      1,
+      0,
+      3,
+      4,
+      2,
+      0
+    ],
+    "rootString": 6,
+    "description": "Elegantes F#maj7-Voicing mit Grundton auf der tiefen E-Saite."
+  },
+  {
+    "id": "min7-f#m7",
+    "name": "F#m7 (Moll-Septime)",
+    "shortName": "F#m7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 2,
+    "frets": [
+      2,
+      4,
+      2,
+      2,
+      2,
+      2
+    ],
+    "fingers": [
+      1,
+      3,
+      1,
+      1,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Geschmeidiger F#m7-Griff (Em7-Barrée-Shape).",
+    "barre": {
+      "fret": 2,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "dom7-g7",
+    "name": "G7 (Dominant)",
+    "shortName": "G7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 3,
+    "frets": [
+      3,
+      5,
+      3,
+      4,
+      3,
+      3
+    ],
+    "fingers": [
+      1,
+      3,
+      1,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Dominantseptakkord G7 (E7-Shape) für Blues, Rock & Funk.",
+    "barre": {
+      "fret": 3,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj7-gmaj7",
+    "name": "Gmaj7 (Große Septime)",
+    "shortName": "Gmaj7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 3,
+    "frets": [
+      3,
+      -1,
+      4,
+      4,
+      3,
+      -1
+    ],
+    "fingers": [
+      1,
+      0,
+      3,
+      4,
+      2,
+      0
+    ],
+    "rootString": 6,
+    "description": "Elegantes Gmaj7-Voicing mit Grundton auf der tiefen E-Saite."
+  },
+  {
+    "id": "min7-gm7",
+    "name": "Gm7 (Moll-Septime)",
+    "shortName": "Gm7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 3,
+    "frets": [
+      3,
+      5,
+      3,
+      3,
+      3,
+      3
+    ],
+    "fingers": [
+      1,
+      3,
+      1,
+      1,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Geschmeidiger Gm7-Griff (Em7-Barrée-Shape).",
+    "barre": {
+      "fret": 3,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "dom7-ab7",
+    "name": "Ab7 (Dominant)",
+    "shortName": "Ab7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 4,
+    "frets": [
+      4,
+      6,
+      4,
+      5,
+      4,
+      4
+    ],
+    "fingers": [
+      1,
+      3,
+      1,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Dominantseptakkord Ab7 (E7-Shape) für Blues, Rock & Funk.",
+    "barre": {
+      "fret": 4,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj7-abmaj7",
+    "name": "Abmaj7 (Große Septime)",
+    "shortName": "Abmaj7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 4,
+    "frets": [
+      4,
+      -1,
+      5,
+      5,
+      4,
+      -1
+    ],
+    "fingers": [
+      1,
+      0,
+      3,
+      4,
+      2,
+      0
+    ],
+    "rootString": 6,
+    "description": "Elegantes Abmaj7-Voicing mit Grundton auf der tiefen E-Saite."
+  },
+  {
+    "id": "min7-abm7",
+    "name": "Abm7 (Moll-Septime)",
+    "shortName": "Abm7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 4,
+    "frets": [
+      4,
+      6,
+      4,
+      4,
+      4,
+      4
+    ],
+    "fingers": [
+      1,
+      3,
+      1,
+      1,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Geschmeidiger Abm7-Griff (Em7-Barrée-Shape).",
+    "barre": {
+      "fret": 4,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "dom7-a7",
+    "name": "A7 (Dominant)",
+    "shortName": "A7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 5,
+    "frets": [
+      5,
+      7,
+      5,
+      6,
+      5,
+      5
+    ],
+    "fingers": [
+      1,
+      3,
+      1,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Dominantseptakkord A7 (E7-Shape) für Blues, Rock & Funk.",
+    "barre": {
+      "fret": 5,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj7-amaj7",
+    "name": "Amaj7 (Große Septime)",
+    "shortName": "Amaj7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 5,
+    "frets": [
+      5,
+      -1,
+      6,
+      6,
+      5,
+      -1
+    ],
+    "fingers": [
+      1,
+      0,
+      3,
+      4,
+      2,
+      0
+    ],
+    "rootString": 6,
+    "description": "Elegantes Amaj7-Voicing mit Grundton auf der tiefen E-Saite."
+  },
+  {
+    "id": "min7-am7",
+    "name": "Am7 (Moll-Septime)",
+    "shortName": "Am7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 5,
+    "frets": [
+      5,
+      7,
+      5,
+      5,
+      5,
+      5
+    ],
+    "fingers": [
+      1,
+      3,
+      1,
+      1,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Geschmeidiger Am7-Griff (Em7-Barrée-Shape).",
+    "barre": {
+      "fret": 5,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "dom7-bb7",
+    "name": "Bb7 (Dominant)",
+    "shortName": "Bb7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 6,
+    "frets": [
+      6,
+      8,
+      6,
+      7,
+      6,
+      6
+    ],
+    "fingers": [
+      1,
+      3,
+      1,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Dominantseptakkord Bb7 (E7-Shape) für Blues, Rock & Funk.",
+    "barre": {
+      "fret": 6,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj7-bbmaj7",
+    "name": "Bbmaj7 (Große Septime)",
+    "shortName": "Bbmaj7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 6,
+    "frets": [
+      6,
+      -1,
+      7,
+      7,
+      6,
+      -1
+    ],
+    "fingers": [
+      1,
+      0,
+      3,
+      4,
+      2,
+      0
+    ],
+    "rootString": 6,
+    "description": "Elegantes Bbmaj7-Voicing mit Grundton auf der tiefen E-Saite."
+  },
+  {
+    "id": "min7-bbm7",
+    "name": "Bbm7 (Moll-Septime)",
+    "shortName": "Bbm7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 6,
+    "frets": [
+      6,
+      8,
+      6,
+      6,
+      6,
+      6
+    ],
+    "fingers": [
+      1,
+      3,
+      1,
+      1,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Geschmeidiger Bbm7-Griff (Em7-Barrée-Shape).",
+    "barre": {
+      "fret": 6,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "dom7-b7",
+    "name": "B7 (Dominant)",
+    "shortName": "B7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 2,
+    "frets": [
+      -1,
+      2,
+      4,
+      2,
+      4,
+      2
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      1,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Dominantseptakkord B7 (A7-Shape) mit klarer Septime.",
+    "barre": {
+      "fret": 2,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "maj7-bmaj7",
+    "name": "Bmaj7 (Große Septime)",
+    "shortName": "Bmaj7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 2,
+    "frets": [
+      -1,
+      2,
+      4,
+      3,
+      4,
+      2
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      2,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Warmer Bmaj7-Griff (Amaj7-Shape) für Jazz, Soul & Balladen.",
+    "barre": {
+      "fret": 2,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "min7-bm7",
+    "name": "Bm7 (Moll-Septime)",
+    "shortName": "Bm7",
+    "mode": "both",
+    "category": "Septakkorde",
+    "baseFret": 2,
+    "frets": [
+      -1,
+      2,
+      4,
+      2,
+      3,
+      2
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      1,
+      2,
+      1
+    ],
+    "rootString": 5,
+    "description": "Vielseitiger Bm7-Griff (Am7-Barrée-Shape).",
+    "barre": {
+      "fret": 2,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus2-csus2",
+    "name": "Csus2",
+    "shortName": "Csus2",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 3,
+    "frets": [
+      -1,
+      3,
+      5,
+      5,
+      3,
+      3
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 5,
+    "description": "Offen klingender Csus2 ohne Terz — perfekt für schwebende Intros.",
+    "barre": {
+      "fret": 3,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus4-csus4",
+    "name": "Csus4",
+    "shortName": "Csus4",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 3,
+    "frets": [
+      -1,
+      3,
+      5,
+      5,
+      6,
+      3
+    ],
+    "fingers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Spannungsgeladener Csus4 (A-Shape) mit Quart-Vorhalt.",
+    "barre": {
+      "fret": 3,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus2-c#sus2",
+    "name": "C#sus2",
+    "shortName": "C#sus2",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 4,
+    "frets": [
+      -1,
+      4,
+      6,
+      6,
+      4,
+      4
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 5,
+    "description": "Offen klingender C#sus2 ohne Terz — perfekt für schwebende Intros.",
+    "barre": {
+      "fret": 4,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus4-c#sus4",
+    "name": "C#sus4",
+    "shortName": "C#sus4",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 4,
+    "frets": [
+      -1,
+      4,
+      6,
+      6,
+      7,
+      4
+    ],
+    "fingers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Spannungsgeladener C#sus4 (A-Shape) mit Quart-Vorhalt.",
+    "barre": {
+      "fret": 4,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus2-dsus2",
+    "name": "Dsus2",
+    "shortName": "Dsus2",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 5,
+    "frets": [
+      -1,
+      5,
+      7,
+      7,
+      5,
+      5
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 5,
+    "description": "Offen klingender Dsus2 ohne Terz — perfekt für schwebende Intros.",
+    "barre": {
+      "fret": 5,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus4-dsus4",
+    "name": "Dsus4",
+    "shortName": "Dsus4",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 5,
+    "frets": [
+      -1,
+      5,
+      7,
+      7,
+      8,
+      5
+    ],
+    "fingers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Spannungsgeladener Dsus4 (A-Shape) mit Quart-Vorhalt.",
+    "barre": {
+      "fret": 5,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus2-ebsus2",
+    "name": "Ebsus2",
+    "shortName": "Ebsus2",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 6,
+    "frets": [
+      -1,
+      6,
+      8,
+      8,
+      6,
+      6
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 5,
+    "description": "Offen klingender Ebsus2 ohne Terz — perfekt für schwebende Intros.",
+    "barre": {
+      "fret": 6,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus4-ebsus4",
+    "name": "Ebsus4",
+    "shortName": "Ebsus4",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 6,
+    "frets": [
+      -1,
+      6,
+      8,
+      8,
+      9,
+      6
+    ],
+    "fingers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Spannungsgeladener Ebsus4 (A-Shape) mit Quart-Vorhalt.",
+    "barre": {
+      "fret": 6,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus2-esus2",
+    "name": "Esus2",
+    "shortName": "Esus2",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 7,
+    "frets": [
+      -1,
+      7,
+      9,
+      9,
+      7,
+      7
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 5,
+    "description": "Offen klingender Esus2 ohne Terz — perfekt für schwebende Intros.",
+    "barre": {
+      "fret": 7,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus4-esus4",
+    "name": "Esus4",
+    "shortName": "Esus4",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 7,
+    "frets": [
+      -1,
+      7,
+      9,
+      9,
+      10,
+      7
+    ],
+    "fingers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      1
+    ],
+    "rootString": 5,
+    "description": "Spannungsgeladener Esus4 (A-Shape) mit Quart-Vorhalt.",
+    "barre": {
+      "fret": 7,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus2-fsus2",
+    "name": "Fsus2",
+    "shortName": "Fsus2",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 8,
+    "frets": [
+      -1,
+      8,
+      10,
+      10,
+      8,
+      8
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 5,
+    "description": "Offen klingender Fsus2 ohne Terz — perfekt für schwebende Intros.",
+    "barre": {
+      "fret": 8,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus4-fsus4",
+    "name": "Fsus4",
+    "shortName": "Fsus4",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 1,
+    "frets": [
+      1,
+      3,
+      3,
+      3,
+      1,
+      1
+    ],
+    "fingers": [
+      1,
+      2,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Spannungsgeladener Fsus4 (E-Shape) — löst sich klassisch nach F-Dur auf.",
+    "barre": {
+      "fret": 1,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus2-f#sus2",
+    "name": "F#sus2",
+    "shortName": "F#sus2",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 9,
+    "frets": [
+      -1,
+      9,
+      11,
+      11,
+      9,
+      9
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 5,
+    "description": "Offen klingender F#sus2 ohne Terz — perfekt für schwebende Intros.",
+    "barre": {
+      "fret": 9,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus4-f#sus4",
+    "name": "F#sus4",
+    "shortName": "F#sus4",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 2,
+    "frets": [
+      2,
+      4,
+      4,
+      4,
+      2,
+      2
+    ],
+    "fingers": [
+      1,
+      2,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Spannungsgeladener F#sus4 (E-Shape) — löst sich klassisch nach F#-Dur auf.",
+    "barre": {
+      "fret": 2,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus2-gsus2",
+    "name": "Gsus2",
+    "shortName": "Gsus2",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 10,
+    "frets": [
+      -1,
+      10,
+      12,
+      12,
+      10,
+      10
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 5,
+    "description": "Offen klingender Gsus2 ohne Terz — perfekt für schwebende Intros.",
+    "barre": {
+      "fret": 10,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus4-gsus4",
+    "name": "Gsus4",
+    "shortName": "Gsus4",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 3,
+    "frets": [
+      3,
+      5,
+      5,
+      5,
+      3,
+      3
+    ],
+    "fingers": [
+      1,
+      2,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Spannungsgeladener Gsus4 (E-Shape) — löst sich klassisch nach G-Dur auf.",
+    "barre": {
+      "fret": 3,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus2-absus2",
+    "name": "Absus2",
+    "shortName": "Absus2",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 11,
+    "frets": [
+      -1,
+      11,
+      13,
+      13,
+      11,
+      11
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 5,
+    "description": "Offen klingender Absus2 ohne Terz — perfekt für schwebende Intros.",
+    "barre": {
+      "fret": 11,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus4-absus4",
+    "name": "Absus4",
+    "shortName": "Absus4",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 4,
+    "frets": [
+      4,
+      6,
+      6,
+      6,
+      4,
+      4
+    ],
+    "fingers": [
+      1,
+      2,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Spannungsgeladener Absus4 (E-Shape) — löst sich klassisch nach Ab-Dur auf.",
+    "barre": {
+      "fret": 4,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus2-asus2",
+    "name": "Asus2",
+    "shortName": "Asus2",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 12,
+    "frets": [
+      -1,
+      12,
+      14,
+      14,
+      12,
+      12
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 5,
+    "description": "Offen klingender Asus2 ohne Terz — perfekt für schwebende Intros.",
+    "barre": {
+      "fret": 12,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus4-asus4",
+    "name": "Asus4",
+    "shortName": "Asus4",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 5,
+    "frets": [
+      5,
+      7,
+      7,
+      7,
+      5,
+      5
+    ],
+    "fingers": [
+      1,
+      2,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Spannungsgeladener Asus4 (E-Shape) — löst sich klassisch nach A-Dur auf.",
+    "barre": {
+      "fret": 5,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus2-bbsus2",
+    "name": "Bbsus2",
+    "shortName": "Bbsus2",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      1,
+      3,
+      3,
+      1,
+      1
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 5,
+    "description": "Offen klingender Bbsus2 ohne Terz — perfekt für schwebende Intros.",
+    "barre": {
+      "fret": 1,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus4-bbsus4",
+    "name": "Bbsus4",
+    "shortName": "Bbsus4",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 6,
+    "frets": [
+      6,
+      8,
+      8,
+      8,
+      6,
+      6
+    ],
+    "fingers": [
+      1,
+      2,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Spannungsgeladener Bbsus4 (E-Shape) — löst sich klassisch nach Bb-Dur auf.",
+    "barre": {
+      "fret": 6,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus2-bsus2",
+    "name": "Bsus2",
+    "shortName": "Bsus2",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 2,
+    "frets": [
+      -1,
+      2,
+      4,
+      4,
+      2,
+      2
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 5,
+    "description": "Offen klingender Bsus2 ohne Terz — perfekt für schwebende Intros.",
+    "barre": {
+      "fret": 2,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "sus4-bsus4",
+    "name": "Bsus4",
+    "shortName": "Bsus4",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 7,
+    "frets": [
+      7,
+      9,
+      9,
+      9,
+      7,
+      7
+    ],
+    "fingers": [
+      1,
+      2,
+      3,
+      4,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Spannungsgeladener Bsus4 (E-Shape) — löst sich klassisch nach B-Dur auf.",
+    "barre": {
+      "fret": 7,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "add9-d",
+    "name": "Dadd9",
+    "shortName": "Dadd9",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      5,
+      4,
+      2,
+      3,
+      0
+    ],
+    "fingers": [
+      0,
+      4,
+      3,
+      1,
+      2,
+      0
+    ],
+    "rootString": 5,
+    "description": "Strahlender Dadd9 mit großer Terz (F#) und offener hoher e-Saite (None)."
+  },
+  {
+    "id": "add9-e",
+    "name": "Eadd9 (Offen)",
+    "shortName": "Eadd9",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 1,
+    "frets": [
+      0,
+      2,
+      4,
+      1,
+      0,
+      0
+    ],
+    "fingers": [
+      0,
+      2,
+      4,
+      1,
+      0,
+      0
+    ],
+    "rootString": 6,
+    "description": "Satter Eadd9 mit markanter None (F#) auf der D-Saite."
+  },
+  {
+    "id": "add9-f",
+    "name": "Fadd9",
+    "shortName": "Fadd9",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      -1,
+      3,
+      2,
+      1,
+      3
+    ],
+    "fingers": [
+      0,
+      0,
+      3,
+      2,
+      1,
+      4
+    ],
+    "rootString": 4,
+    "description": "Moderner Fadd9-Griff ohne Vollbarrée."
+  },
+  {
+    "id": "add9-g",
+    "name": "Gadd9",
+    "shortName": "Gadd9",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 1,
+    "frets": [
+      3,
+      0,
+      0,
+      2,
+      0,
+      3
+    ],
+    "fingers": [
+      2,
+      0,
+      0,
+      1,
+      0,
+      3
+    ],
+    "rootString": 6,
+    "description": "Offener Gadd9 mit klingender A-Saite als None."
+  },
+  {
+    "id": "add9-a",
+    "name": "Aadd9 (Offen)",
+    "shortName": "Aadd9",
+    "mode": "both",
+    "category": "Sus & Add",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      0,
+      2,
+      4,
+      2,
+      0
+    ],
+    "fingers": [
+      0,
+      0,
+      1,
+      4,
+      2,
+      0
+    ],
+    "rootString": 5,
+    "description": "Klarer Aadd9 mit H/B auf der G-Saite."
+  },
+  {
+    "id": "barre-a-c",
+    "name": "C-Dur (A-Typ Barrée)",
+    "shortName": "C (A-Barrée)",
+    "mode": "both",
+    "category": "Barrée-Griffe",
+    "baseFret": 3,
+    "frets": [
+      -1,
+      3,
+      5,
+      5,
+      5,
+      3
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      3,
+      3,
+      1
+    ],
+    "rootString": 5,
+    "description": "Verschiebbarer A-Typ-Barrée für C-Dur ab der A-Saite.",
+    "barre": {
+      "fret": 3,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "barre-e-c#",
+    "name": "C#-Dur (E-Typ Barrée)",
+    "shortName": "C# (E-Barrée)",
+    "mode": "both",
+    "category": "Barrée-Griffe",
+    "baseFret": 9,
+    "frets": [
+      9,
+      11,
+      11,
+      10,
+      9,
+      9
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Verschiebbarer E-Typ-Barrée für C#-Dur über alle 6 Saiten.",
+    "barre": {
+      "fret": 9,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "barre-a-d",
+    "name": "D-Dur (A-Typ Barrée)",
+    "shortName": "D (A-Barrée)",
+    "mode": "both",
+    "category": "Barrée-Griffe",
+    "baseFret": 5,
+    "frets": [
+      -1,
+      5,
+      7,
+      7,
+      7,
+      5
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      3,
+      3,
+      1
+    ],
+    "rootString": 5,
+    "description": "Verschiebbarer A-Typ-Barrée für D-Dur ab der A-Saite.",
+    "barre": {
+      "fret": 5,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "barre-e-eb",
+    "name": "Eb-Dur (E-Typ Barrée)",
+    "shortName": "Eb (E-Barrée)",
+    "mode": "both",
+    "category": "Barrée-Griffe",
+    "baseFret": 11,
+    "frets": [
+      11,
+      13,
+      13,
+      12,
+      11,
+      11
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Verschiebbarer E-Typ-Barrée für Eb-Dur über alle 6 Saiten.",
+    "barre": {
+      "fret": 11,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "barre-a-e",
+    "name": "E-Dur (A-Typ Barrée)",
+    "shortName": "E (A-Barrée)",
+    "mode": "both",
+    "category": "Barrée-Griffe",
+    "baseFret": 7,
+    "frets": [
+      -1,
+      7,
+      9,
+      9,
+      9,
+      7
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      3,
+      3,
+      1
+    ],
+    "rootString": 5,
+    "description": "Verschiebbarer A-Typ-Barrée für E-Dur ab der A-Saite.",
+    "barre": {
+      "fret": 7,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "barre-e-f",
+    "name": "F-Dur (E-Typ Barrée)",
+    "shortName": "F (E-Barrée)",
+    "mode": "both",
+    "category": "Barrée-Griffe",
+    "baseFret": 1,
+    "frets": [
+      1,
+      3,
+      3,
+      2,
+      1,
+      1
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Verschiebbarer E-Typ-Barrée für F-Dur über alle 6 Saiten.",
+    "barre": {
+      "fret": 1,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "barre-a-f#",
+    "name": "F#-Dur (A-Typ Barrée)",
+    "shortName": "F# (A-Barrée)",
+    "mode": "both",
+    "category": "Barrée-Griffe",
+    "baseFret": 9,
+    "frets": [
+      -1,
+      9,
+      11,
+      11,
+      11,
+      9
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      3,
+      3,
+      1
+    ],
+    "rootString": 5,
+    "description": "Verschiebbarer A-Typ-Barrée für F#-Dur ab der A-Saite.",
+    "barre": {
+      "fret": 9,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "barre-e-g",
+    "name": "G-Dur (E-Typ Barrée)",
+    "shortName": "G (E-Barrée)",
+    "mode": "both",
+    "category": "Barrée-Griffe",
+    "baseFret": 3,
+    "frets": [
+      3,
+      5,
+      5,
+      4,
+      3,
+      3
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Verschiebbarer E-Typ-Barrée für G-Dur über alle 6 Saiten.",
+    "barre": {
+      "fret": 3,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "barre-a-ab",
+    "name": "Ab-Dur (A-Typ Barrée)",
+    "shortName": "Ab (A-Barrée)",
+    "mode": "both",
+    "category": "Barrée-Griffe",
+    "baseFret": 11,
+    "frets": [
+      -1,
+      11,
+      13,
+      13,
+      13,
+      11
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      3,
+      3,
+      1
+    ],
+    "rootString": 5,
+    "description": "Verschiebbarer A-Typ-Barrée für Ab-Dur ab der A-Saite.",
+    "barre": {
+      "fret": 11,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "barre-e-a",
+    "name": "A-Dur (E-Typ Barrée)",
+    "shortName": "A (E-Barrée)",
+    "mode": "both",
+    "category": "Barrée-Griffe",
+    "baseFret": 5,
+    "frets": [
+      5,
+      7,
+      7,
+      6,
+      5,
+      5
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Verschiebbarer E-Typ-Barrée für A-Dur über alle 6 Saiten.",
+    "barre": {
+      "fret": 5,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "barre-a-bb",
+    "name": "Bb-Dur (A-Typ Barrée)",
+    "shortName": "Bb (A-Barrée)",
+    "mode": "both",
+    "category": "Barrée-Griffe",
+    "baseFret": 1,
+    "frets": [
+      -1,
+      1,
+      3,
+      3,
+      3,
+      1
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      3,
+      3,
+      1
+    ],
+    "rootString": 5,
+    "description": "Verschiebbarer A-Typ-Barrée für Bb-Dur ab der A-Saite.",
+    "barre": {
+      "fret": 1,
+      "fromString": 5,
+      "toString": 1
+    }
+  },
+  {
+    "id": "barre-e-b",
+    "name": "B-Dur (E-Typ Barrée)",
+    "shortName": "B (E-Barrée)",
+    "mode": "both",
+    "category": "Barrée-Griffe",
+    "baseFret": 7,
+    "frets": [
+      7,
+      9,
+      9,
+      8,
+      7,
+      7
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      2,
+      1,
+      1
+    ],
+    "rootString": 6,
+    "description": "Verschiebbarer E-Typ-Barrée für B-Dur über alle 6 Saiten.",
+    "barre": {
+      "fret": 7,
+      "fromString": 6,
+      "toString": 1
+    }
+  },
+  {
+    "id": "power-e5-open",
+    "name": "E5 Powerchord (Offen)",
+    "shortName": "E5",
+    "mode": "electric",
+    "category": "Powerchords",
+    "baseFret": 1,
+    "frets": [
+      0,
+      2,
+      2,
+      -1,
+      -1,
+      -1
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      0,
+      0,
+      0
+    ],
+    "rootString": 6,
+    "description": "Druckvoller offener Rock- und Metal-Powerchord auf den tiefsten 3 Saiten."
+  },
+  {
+    "id": "power-c5",
+    "name": "C5 Powerchord",
+    "shortName": "C5",
+    "mode": "electric",
+    "category": "Powerchords",
+    "baseFret": 3,
+    "frets": [
+      -1,
+      3,
+      5,
+      5,
+      -1,
+      -1
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      0,
+      0
+    ],
+    "rootString": 5,
+    "description": "Knackiger C5-Powerchord auf der A-Saite — tiefe E-Saite mit Zeigefingerspitze dämpfen."
+  },
+  {
+    "id": "power-c#5",
+    "name": "C#5 Powerchord",
+    "shortName": "C#5",
+    "mode": "electric",
+    "category": "Powerchords",
+    "baseFret": 4,
+    "frets": [
+      -1,
+      4,
+      6,
+      6,
+      -1,
+      -1
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      0,
+      0
+    ],
+    "rootString": 5,
+    "description": "Knackiger C#5-Powerchord auf der A-Saite — tiefe E-Saite mit Zeigefingerspitze dämpfen."
+  },
+  {
+    "id": "power-d5",
+    "name": "D5 Powerchord",
+    "shortName": "D5",
+    "mode": "electric",
+    "category": "Powerchords",
+    "baseFret": 5,
+    "frets": [
+      -1,
+      5,
+      7,
+      7,
+      -1,
+      -1
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      0,
+      0
+    ],
+    "rootString": 5,
+    "description": "Knackiger D5-Powerchord auf der A-Saite — tiefe E-Saite mit Zeigefingerspitze dämpfen."
+  },
+  {
+    "id": "power-eb5",
+    "name": "Eb5 Powerchord",
+    "shortName": "Eb5",
+    "mode": "electric",
+    "category": "Powerchords",
+    "baseFret": 6,
+    "frets": [
+      -1,
+      6,
+      8,
+      8,
+      -1,
+      -1
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      0,
+      0
+    ],
+    "rootString": 5,
+    "description": "Knackiger Eb5-Powerchord auf der A-Saite — tiefe E-Saite mit Zeigefingerspitze dämpfen."
+  },
+  {
+    "id": "power-e5",
+    "name": "E5 Powerchord",
+    "shortName": "E5",
+    "mode": "electric",
+    "category": "Powerchords",
+    "baseFret": 7,
+    "frets": [
+      -1,
+      7,
+      9,
+      9,
+      -1,
+      -1
+    ],
+    "fingers": [
+      0,
+      1,
+      3,
+      4,
+      0,
+      0
+    ],
+    "rootString": 5,
+    "description": "Knackiger E5-Powerchord auf der A-Saite — tiefe E-Saite mit Zeigefingerspitze dämpfen."
+  },
+  {
+    "id": "power-f5",
+    "name": "F5 Powerchord",
+    "shortName": "F5",
+    "mode": "electric",
+    "category": "Powerchords",
+    "baseFret": 1,
+    "frets": [
+      1,
+      3,
+      3,
+      -1,
+      -1,
+      -1
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      0,
+      0,
+      0
+    ],
+    "rootString": 6,
+    "description": "Klassischer F5-Powerchord (Grundton, Quinte, Oktave) auf der E-Saite."
+  },
+  {
+    "id": "power-f#5",
+    "name": "F#5 Powerchord",
+    "shortName": "F#5",
+    "mode": "electric",
+    "category": "Powerchords",
+    "baseFret": 2,
+    "frets": [
+      2,
+      4,
+      4,
+      -1,
+      -1,
+      -1
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      0,
+      0,
+      0
+    ],
+    "rootString": 6,
+    "description": "Klassischer F#5-Powerchord (Grundton, Quinte, Oktave) auf der E-Saite."
+  },
+  {
+    "id": "power-g5",
+    "name": "G5 Powerchord",
+    "shortName": "G5",
+    "mode": "electric",
+    "category": "Powerchords",
+    "baseFret": 3,
+    "frets": [
+      3,
+      5,
+      5,
+      -1,
+      -1,
+      -1
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      0,
+      0,
+      0
+    ],
+    "rootString": 6,
+    "description": "Klassischer G5-Powerchord (Grundton, Quinte, Oktave) auf der E-Saite."
+  },
+  {
+    "id": "power-ab5",
+    "name": "Ab5 Powerchord",
+    "shortName": "Ab5",
+    "mode": "electric",
+    "category": "Powerchords",
+    "baseFret": 4,
+    "frets": [
+      4,
+      6,
+      6,
+      -1,
+      -1,
+      -1
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      0,
+      0,
+      0
+    ],
+    "rootString": 6,
+    "description": "Klassischer Ab5-Powerchord (Grundton, Quinte, Oktave) auf der E-Saite."
+  },
+  {
+    "id": "power-a5",
+    "name": "A5 Powerchord",
+    "shortName": "A5",
+    "mode": "electric",
+    "category": "Powerchords",
+    "baseFret": 5,
+    "frets": [
+      5,
+      7,
+      7,
+      -1,
+      -1,
+      -1
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      0,
+      0,
+      0
+    ],
+    "rootString": 6,
+    "description": "Klassischer A5-Powerchord (Grundton, Quinte, Oktave) auf der E-Saite."
+  },
+  {
+    "id": "power-bb5",
+    "name": "Bb5 Powerchord",
+    "shortName": "Bb5",
+    "mode": "electric",
+    "category": "Powerchords",
+    "baseFret": 6,
+    "frets": [
+      6,
+      8,
+      8,
+      -1,
+      -1,
+      -1
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      0,
+      0,
+      0
+    ],
+    "rootString": 6,
+    "description": "Klassischer Bb5-Powerchord (Grundton, Quinte, Oktave) auf der E-Saite."
+  },
+  {
+    "id": "power-b5",
+    "name": "B5 Powerchord",
+    "shortName": "B5",
+    "mode": "electric",
+    "category": "Powerchords",
+    "baseFret": 7,
+    "frets": [
+      7,
+      9,
+      9,
+      -1,
+      -1,
+      -1
+    ],
+    "fingers": [
+      1,
+      3,
+      4,
+      0,
+      0,
+      0
+    ],
+    "rootString": 6,
+    "description": "Klassischer B5-Powerchord (Grundton, Quinte, Oktave) auf der E-Saite."
+  }
+]
