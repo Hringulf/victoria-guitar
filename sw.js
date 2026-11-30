@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'victoria-guitar-studio-v2';
+const CACHE_VERSION = 'victoria-guitar-studio-v3';
 const PRECACHE_ASSETS = [
   './',
   './index.html',
